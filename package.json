@@ -1,0 +1,36 @@
+{
+  "name": "mostruario",
+  "private": true,
+  "version": "1.0.0",
+  "description": "PWA offline-first para revendedoras: venda na rua, crediário, cobrança e catálogo.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:demo": "vite --mode demo",
+    "build": "tsc -b && vite build",
+    "build:demo": "tsc -b && vite build --mode demo",
+    "preview": "vite preview",
+    "typecheck": "tsc -b",
+    "testar:sql": "node scripts/testar-esquema.mjs"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.1",
+    "@supabase/supabase-js": "^2.120.0",
+    "dexie": "^4.4.7",
+    "dexie-react-hooks": "^4.4.0",
+    "jspdf": "^4.2.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7",
+    "write-excel-file": "^4.1.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vite-plugin-pwa": "^2.0.0"
+  }
+}

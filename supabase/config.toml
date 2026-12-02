@@ -1,0 +1,11 @@
+# Configuração usada pelo Supabase CLI (npx supabase ...).
+# Troque pelo id do seu projeto (Project Settings > General).
+project_id = "seu-projeto"
+
+[functions.admin-usuarios]
+# A própria função confere a sessão e se o usuário é administrador.
+verify_jwt = false
+
+[functions.aviso-diario]
+# A função confere o segredo do agendamento ou a sessão de um usuário autorizado.
+verify_jwt = false

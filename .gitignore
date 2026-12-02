@@ -1,0 +1,21 @@
+# Dependências e build
+node_modules/
+dist/
+dist-pages/
+dev-dist/
+*.tsbuildinfo
+
+# Segredos e configurações locais (NUNCA versionar)
+.env
+.env.local
+.env.*.local
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Supabase CLI (arquivos locais)
+supabase/.temp/
