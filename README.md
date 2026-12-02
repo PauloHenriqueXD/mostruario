@@ -7,7 +7,7 @@
 
 > **Demonstração:** roda inteira no navegador, com dados fictícios. Nada é enviado a servidor nenhum.
 > **Live demo:** runs entirely in the browser with fake data. Nothing is sent to any server.
-> `https://SEU-USUARIO.github.io/mostruario/`
+> `https://PauloHenriqueXD.github.io/mostruario/`
 
 | Vender | Receber |
 | --- | --- |
